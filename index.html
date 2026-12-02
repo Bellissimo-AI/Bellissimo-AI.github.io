@@ -9,64 +9,35 @@
     <title>Junhyung Kim — AI Researcher</title>
 
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23101b2d'/><text x='50' y='67' text-anchor='middle' fill='%23fff' font-size='50' font-family='Arial'>JK</text></svg>">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Manrope:wght@500;600;700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="stylesheet.css?v=20260623d">
+    <link rel="stylesheet" href="academic.css">
   </head>
 
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
 
-    <nav class="navbar" aria-label="Primary navigation">
-      <div class="shell navbar-inner">
-        <a class="navbar-brand" href="#about" aria-label="Junhyung Kim, back to top">
-          <span class="brand-mark">JK</span>
-          <span>Junhyung Kim</span>
-        </a>
-
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
-          <span></span><span></span>
-        </button>
-
-        <div class="navbar-links" id="nav-links">
+    <aside class="sidebar">
+      <img class="portrait" src="images/me/profile1.png" alt="Junhyung Kim">
+      <div><h1>Junhyung Kim</h1><p class="role">Undergraduate Researcher<br>Applied Artificial Intelligence</p></div>
+      <nav aria-label="Sections"><div class="navbar-links" id="nav-links">
           <a href="#about">About</a>
           <a href="#research">Research</a>
-          <a href="#experience">Experiences</a>
           <a href="#publications">Publications</a>
+          <a href="#experience">Experiences</a>
           <a href="#awards">Awards</a>
           <a href="#scholarship">Scholarships</a>
-        </div>
-      </div>
-    </nav>
-
-    <header class="hero" id="about">
-      <div class="shell hero-grid">
-        <div class="hero-copy reveal">
-          <h1>Junhyung Kim</h1>
-          <p class="hero-role">Undergraduate Researcher · Applied Artificial Intelligence</p>
-
-          <div class="hero-intro">
-            <p>I study Applied Artificial Intelligence at <a href="https://www.skku.edu/eng/index.do">Sungkyunkwan University</a> and work as a research intern at the <a href="https://viplab.snu.ac.kr/index.html">VIP Lab</a>, <a href="https://en.snu.ac.kr/">Seoul National University</a>, advised by <a href="http://www.joonseok.net/home.html">Prof. Joonseok Lee</a>.</p>
-          </div>
-
-          <div class="hero-actions">
+        </div></nav>
+      <div class="hero-actions">
             <a class="button button-primary" href="mailto:at100@g.skku.edu">Email</a>
             <a class="button button-secondary" href="CV/CV.pdf">CV</a>
             <a class="button button-secondary" href="https://www.linkedin.com/in/bellissimo-ai">LinkedIn</a>
             <a class="button button-secondary" href="https://github.com/Bellissimo-AI">GitHub</a>
           </div>
-        </div>
-
-        <div class="portrait-wrap reveal">
-          <div class="portrait-frame">
-            <img src="images/me/profile1.png" alt="Portrait of Junhyung Kim" width="1200" height="1800">
-          </div>
-        </div>
-      </div>
-    </header>
-
+      <button id="theme" type="button">Dark mode</button>
+    </aside>
     <main id="main-content">
+      <section id="about" aria-label="About"><div class="hero-intro">
+            <p>I study Applied Artificial Intelligence at <a href="https://www.skku.edu/eng/index.do">Sungkyunkwan University</a> and work as a research intern at the <a href="https://viplab.snu.ac.kr/index.html">VIP Lab</a>, <a href="https://en.snu.ac.kr/">Seoul National University</a>, advised by <a href="http://www.joonseok.net/home.html">Prof. Joonseok Lee</a>.</p>
+          </div></section>
       <section class="section research-section" id="research">
         <div class="shell two-column">
           <div class="section-heading reveal">
@@ -97,6 +68,54 @@
         </div>
       </section>
 
+      <section class="section publications-section" id="publications">
+        <div class="shell">
+          <div class="section-top reveal">
+            <div>
+              <h2>Publications</h2>
+            </div>
+          </div>
+
+          <div class="publication-list reveal">
+            <article class="publication-item">
+              <span class="publication-number">01</span>
+              <div class="publication-content">
+                <h3>DRUM: Dense Reliability Utilization Module for Robust Autonomous Driving Perception</h3>
+                <p class="authors"><strong>Junhyung Kim</strong>, Mingu Kang, YunSeok Choi<sup>†</sup></p>
+                <p class="venue"><span>The 41st AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>),</span> 2027<br><a class="code-link" href="https://bellissimo-ai.github.io/DRUM-page/" aria-label="View DRUM project website" title="Project website"><svg aria-hidden="true" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.5 3.75 5.5 3.75 9S14.5 18.5 12 21c-2.5-2.5-3.75-5.5-3.75-9S9.5 5.5 12 3z"></path></svg></a> <a class="code-link" href="https://github.com/Bellissimo-AI/DRUM" aria-label="View DRUM code on GitHub"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.419 2.865 8.166 6.839 9.489.5.09.682-.217.682-.481 0-.237-.009-.866-.014-1.699-2.782.604-3.369-1.342-3.369-1.342-.454-1.156-1.11-1.464-1.11-1.464-.908-.621.069-.608.069-.608 1.004.07 1.532 1.03 1.532 1.03.892 1.529 2.341 1.087 2.91.831.091-.647.349-1.087.635-1.337-2.221-.253-4.555-1.111-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.269.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836a9.59 9.59 0 0 1 2.504.337c1.909-1.294 2.748-1.025 2.748-1.025.546 1.378.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.841-2.337 4.687-4.565 4.935.359.309.678.919.678 1.852 0 1.337-.012 2.417-.012 2.747 0 .267.18.577.688.479C19.138 20.162 22 16.417 22 12c0-5.523-4.477-10-10-10Z"/></svg></a></p>
+              </div>
+            </article>
+
+            <article class="publication-item">
+              <span class="publication-number">02</span>
+              <div class="publication-content">
+                <h3>MoSE: A Mixture of Strategies Framework for Emotional Support Conversation</h3>
+                <p class="authors">Junyeop Cha<sup>*</sup>, <strong>Junhyung Kim<sup>*</sup></strong>, Youngwoong Kim<sup>*</sup>, Byungkun Lim<sup>*</sup>, Eunil Park<sup>†</sup></p>
+                <p class="venue"><span>Preprint</span> 2026</p>
+              </div>
+            </article>
+
+            <article class="publication-item">
+              <span class="publication-number">03</span>
+              <div class="publication-content">
+                <h3>A Multi-Domain News Comment–Based Anxiety Index for Stock Price Forecasting</h3>
+                <p class="authors"><strong>Junhyung Kim</strong>, Sohyun An, Daeho Lee<sup>†</sup></p>
+                <p class="venue"><span>Preprint</span> 2025</p>
+              </div>
+            </article>
+
+            <article class="publication-item">
+              <span class="publication-number">04</span>
+              <div class="publication-content">
+                <h3>Analyzing Political Bias in Korean Online Communities Using a Sentiment Analysis Model Based on Soft Voting of KcBERT and KcELECTRA</h3>
+                <p class="authors"><strong>Junhyung Kim</strong>, Jihwan Chun, Sungjun Ha, Changi Choi, Daeho Lee<sup>†</sup></p>
+                <p class="venue"><span>International Telecommunications Policy Review (ITPR)</span> 2025</p>
+              </div>
+            </article>
+          </div>
+          <p class="footnote"><sup>*</sup> Equal contribution. <sup>†</sup> Corresponding author.</p>
+        </div>
+      </section>
       <section class="section" id="experience">
         <div class="shell">
           <div class="section-top reveal">
@@ -151,54 +170,6 @@
         </div>
       </section>
 
-      <section class="section publications-section" id="publications">
-        <div class="shell">
-          <div class="section-top reveal">
-            <div>
-              <h2>Publications</h2>
-            </div>
-          </div>
-
-          <div class="publication-list reveal">
-            <article class="publication-item">
-              <span class="publication-number">01</span>
-              <div class="publication-content">
-                <h3>DRUM: Dense Reliability Utilization Module for Robust Autonomous Driving Perception</h3>
-                <p class="authors"><strong>Junhyung Kim</strong>, Mingu Kang, YunSeok Choi<sup>†</sup></p>
-                <p class="venue"><span>The 41st AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>),</span> 2027<br><a class="code-link" href="https://bellissimo-ai.github.io/DRUM-page/" aria-label="View DRUM project website" title="Project website"><svg aria-hidden="true" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.5 3.75 5.5 3.75 9S14.5 18.5 12 21c-2.5-2.5-3.75-5.5-3.75-9S9.5 5.5 12 3z"></path></svg></a> <a class="code-link" href="https://github.com/Bellissimo-AI/DRUM" aria-label="View DRUM code on GitHub"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.419 2.865 8.166 6.839 9.489.5.09.682-.217.682-.481 0-.237-.009-.866-.014-1.699-2.782.604-3.369-1.342-3.369-1.342-.454-1.156-1.11-1.464-1.11-1.464-.908-.621.069-.608.069-.608 1.004.07 1.532 1.03 1.532 1.03.892 1.529 2.341 1.087 2.91.831.091-.647.349-1.087.635-1.337-2.221-.253-4.555-1.111-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.269.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836a9.59 9.59 0 0 1 2.504.337c1.909-1.294 2.748-1.025 2.748-1.025.546 1.378.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.841-2.337 4.687-4.565 4.935.359.309.678.919.678 1.852 0 1.337-.012 2.417-.012 2.747 0 .267.18.577.688.479C19.138 20.162 22 16.417 22 12c0-5.523-4.477-10-10-10Z"/></svg></a></p>
-              </div>
-            </article>
-
-            <article class="publication-item">
-              <span class="publication-number">02</span>
-              <div class="publication-content">
-                <h3>MoSE: A Mixture of Strategies Framework for Emotional Support Conversation</h3>
-                <p class="authors">Junyeop Cha<sup>*</sup>, <strong>Junhyung Kim<sup>*</sup></strong>, Youngwoong Kim<sup>*</sup>, Byungkun Lim<sup>*</sup>, Eunil Park<sup>†</sup></p>
-                <p class="venue"><span>Preprint</span> 2026</p>
-              </div>
-            </article>
-
-            <article class="publication-item">
-              <span class="publication-number">03</span>
-              <div class="publication-content">
-                <h3>A Multi-Domain News Comment–Based Anxiety Index for Stock Price Forecasting</h3>
-                <p class="authors"><strong>Junhyung Kim</strong>, Sohyun An, Daeho Lee<sup>†</sup></p>
-                <p class="venue"><span>Preprint</span> 2025</p>
-              </div>
-            </article>
-
-            <article class="publication-item">
-              <span class="publication-number">04</span>
-              <div class="publication-content">
-                <h3>Analyzing Political Bias in Korean Online Communities Using a Sentiment Analysis Model Based on Soft Voting of KcBERT and KcELECTRA</h3>
-                <p class="authors"><strong>Junhyung Kim</strong>, Jihwan Chun, Sungjun Ha, Changi Choi, Daeho Lee<sup>†</sup></p>
-                <p class="venue"><span>International Telecommunications Policy Review (ITPR)</span> 2025</p>
-              </div>
-            </article>
-          </div>
-          <p class="footnote"><sup>*</sup> Equal contribution. <sup>†</sup> Corresponding author.</p>
-        </div>
-      </section>
 
       <section class="section collection-section" id="awards" data-filter-section>
         <div class="shell">
@@ -274,7 +245,7 @@
               <span class="collection-badge">National</span>
             </article>
           </div>
-          <p class="filter-summary"><span data-visible-count>3</span> of 11 honors shown</p>
+          <p class="filter-summary"><span data-visible-count>3</span> of 12 honors shown</p>
         </div>
       </section>
 
@@ -331,28 +302,16 @@
 
     <script>
       (() => {
-        const nav = document.querySelector('.navbar');
-        const navToggle = document.querySelector('.nav-toggle');
-        const navLinks = document.querySelector('.navbar-links');
-
-        navToggle.addEventListener('click', () => {
-          const open = navToggle.getAttribute('aria-expanded') === 'true';
-          navToggle.setAttribute('aria-expanded', String(!open));
-          navToggle.setAttribute('aria-label', open ? 'Open navigation' : 'Close navigation');
-          navLinks.classList.toggle('is-open', !open);
-        });
-
-        navLinks.addEventListener('click', event => {
-          if (!event.target.matches('a')) return;
-          navToggle.setAttribute('aria-expanded', 'false');
-          navToggle.setAttribute('aria-label', 'Open navigation');
-          navLinks.classList.remove('is-open');
-        });
-
+        const theme = document.querySelector('#theme');
+        const applyTheme = dark => {
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+          theme.textContent = dark ? 'Light mode' : 'Dark mode';
+        };
+        applyTheme(localStorage.getItem('appearance') ? localStorage.getItem('appearance') === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches);
+        theme.onclick = () => { applyTheme(document.documentElement.dataset.theme !== 'dark'); localStorage.setItem('appearance', document.documentElement.dataset.theme); };
         const trackedLinks = [...document.querySelectorAll('.navbar-links a')];
         const sections = trackedLinks.map(link => document.querySelector(link.hash)).filter(Boolean);
         const updateNav = () => {
-          nav.classList.toggle('is-scrolled', window.scrollY > 12);
           const marker = window.scrollY + Math.min(360, window.innerHeight * 0.45);
           let current = sections[0];
           sections.forEach(section => { if (section.offsetTop <= marker) current = section; });
