@@ -43,8 +43,6 @@
         <h2>News</h2>
         <ul class="news-list">
           <li><span>Our paper <a href="https://bellissimo-ai.github.io/DRUM-page/">DRUM</a> was accepted to AAAI 2027.</span><time datetime="2026-12">Dec 2026</time></li>
-          <li><span>Received the Dean’s List Award at Sungkyunkwan University for Spring 2026.</span><time datetime="2026-11">Nov 2026</time></li>
-          <li><span>Received the GS E&amp;R CEO Award at the BARAM 2026 AI Competition.</span><time datetime="2026-09">Sep 2026</time></li>
         </ul>
       </section>
       <section class="section research-section" id="research">
@@ -321,10 +319,10 @@
         const trackedLinks = [...document.querySelectorAll('.navbar-links a')];
         const sections = trackedLinks.map(link => document.querySelector(link.hash)).filter(Boolean);
         const updateNav = () => {
-          const marker = window.scrollY + Math.min(360, window.innerHeight * 0.45);
+          const marker = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) + 2;
           let current = sections[0];
-          sections.forEach(section => { if (section.offsetTop <= marker) current = section; });
-          if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 8) current = sections.at(-1);
+          sections.forEach(section => { if (section.getBoundingClientRect().top <= marker) current = section; });
+          if (window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 8) current = sections.at(-1);
           trackedLinks.forEach(link => link.classList.toggle('active', link.hash === `#${current.id}`));
         };
         window.addEventListener('scroll', updateNav, { passive: true });
