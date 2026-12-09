@@ -6,3 +6,15 @@
 .news-list{list-style:none;padding:0;margin:10px 0 0}.news-list li{display:flex;align-items:baseline;justify-content:space-between;gap:18px;padding:10px 0}.news-list li+li{border-top:1px solid var(--line)}.news-list time,.pub-year,.pub-key{font-size:13px;color:var(--soft)}.news-list time{white-space:nowrap}
 .publications-section{--lead-bg:#f5f8fd;--lead-edge:#bad1fa}[data-theme=dark] .publications-section{--lead-bg:#171f2d;--lead-edge:#556f99}.pub-key{margin-top:12px}.pub-key:before{content:"";display:inline-block;width:10px;height:12px;margin-right:7px;vertical-align:-1px;background:var(--lead-bg);border-left:3px solid var(--lead-edge);border-radius:3px}.pub-year{margin:24px 0 6px;padding-bottom:7px;border-bottom:1px solid var(--line);letter-spacing:.04em}.publication-item.lead-author{border:0;border-left:3px solid var(--lead-edge);border-radius:9px;background:var(--lead-bg);margin-bottom:6px;padding:13px 16px}.publication-item h4{font-size:15px;line-height:1.4;margin:0;font-weight:600}.publication-item .venue,.publication-item .venue span,.publication-item .venue strong{color:var(--link)}.pub-links{display:flex;gap:16px;margin-top:6px;font-size:13px}
 .publication-item .venue.preprint{color:var(--soft)}
+.honor-group{display:grid;grid-template-columns:minmax(98px,18%) minmax(0,1fr);gap:26px;padding:14px 0}
+.honor-group+.honor-group{border-top:1px solid var(--line)}
+.honor-group>h3{padding-top:10px}
+.honor-group .collection-item{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:2px 14px;padding:10px 0;border-bottom:1px solid var(--line)}
+.honor-group .collection-body{grid-column:1;grid-row:1}
+.honor-group .collection-date{grid-column:2;grid-row:1}
+.honor-group .collection-body p{font-size:13px;margin-top:2px}
+.honor-group:not(.expanded) .collection-desc{display:none}
+.honor-group .collection-item[data-featured=true] .collection-body{border:0;padding:0}
+.honor-toggle{display:block;background:none;border:0;color:var(--link);font-size:13px;padding:9px 0 2px}
+.honor-toggle:hover{text-decoration:underline}
+@media(max-width:620px){.honor-group{grid-template-columns:minmax(0,1fr);gap:4px}.honor-group .collection-date{max-width:12ch;white-space:normal;text-align:right}}
